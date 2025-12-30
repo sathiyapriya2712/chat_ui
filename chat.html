@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WhatsApp Web UI Clone</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #eae6df; height: 100vh; display: flex; }
+
+    .wa-container { display: flex; width: 100%; height: 100vh; }
+
+    /* LEFT ICON BAR */
+    .icon-bar {
+      width: 60px;
+      background: #f0f2f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 0;
+      gap: 20px;
+    }
+    .icon { width: 30px; height: 30px; border-radius: 50%; background: #cfd4d9; }
+
+    /* CHAT LIST */
+    .chat-list {
+      width: 350px;
+      background: #fff;
+      border-right: 1px solid #ddd;
+      display: flex;
+      flex-direction: column;
+    }
+    .chat-header {
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      border-bottom: 1px solid #ddd;
+    }
+    .search {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    .search input {
+      width: 100%;
+      padding: 8px;
+      border-radius: 20px;
+      border: none;
+      background: #f0f2f5;
+    }
+    .chat-item {
+      display: flex;
+      padding: 12px;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .chat-item:hover { background: #f5f5f5; }
+    .avatar { width: 45px; height: 45px; border-radius: 50%; background: #bbb; }
+    .chat-text h4 { font-size: 15px; }
+    .chat-text p { font-size: 13px; color: #666; }
+
+    /* CHAT AREA */
+    .chat-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background: #efeae2;
+    }
+    .chat-top {
+      background: #f0f2f5;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    .messages {
+      flex: 1;
+      padding: 20px;
+      overflow-y: auto;
+    }
+    .msg {
+      max-width: 60%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .sent { background: #d9fdd3; margin-left: auto; }
+    .received { background: #fff; }
+
+    .chat-input {
+      background: #f0f2f5;
+      padding: 10px;
+      display: flex;
+      gap: 10px;
+    }
+    .chat-input input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 20px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="wa-container">
+
+  <div class="icon-bar">
+    <div class="icon"></div>
+    <div class="icon"></div>
+    <div class="icon"></div>
+    <div class="icon"></div>
+  </div>
+
+  <div class="chat-list">
+    <div class="chat-header">Chats</div>
+    <div class="search"><input placeholder="Search or start new chat"></div>
+
+    <div class="chat-item">
+      <div class="avatar"></div>
+      <div class="chat-text">
+        <h4>Alexa</h4>
+        <p>Yeah sure!</p>
+      </div>
+    </div>
+
+    <div class="chat-item">
+      <div class="avatar"></div>
+      <div class="chat-text">
+        <h4>Riya</h4>
+        <p>Voice message</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="chat-area">
+    <div class="chat-top">
+      <div class="avatar"></div>
+      <div>
+        <h4>Alexa</h4>
+        <small>online</small>
+      </div>
+    </div>
+
+    <div class="messages">
+      <div class="msg received">Hi, How are you?</div>
+      <div class="msg sent">Yeah, I'm good</div>
+      <div class="msg received">I need your assignment for a reference. Can you please bring it tomorrow?</div>
+      <div class="msg sent">Yeah sure!</div>
+    </div>
+
+    <div class="chat-input">
+      <input placeholder="Type a message" />
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
